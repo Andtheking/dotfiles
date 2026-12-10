@@ -1,0 +1,18 @@
+cursor {
+    xcursor-theme "miku-cursor"
+    xcursor-size 32
+}
+
+recent-windows {
+    open-delay-ms 50
+    highlight {
+        active-color "#7aa2f7ff"
+        urgent-color "#f7768eff"
+        padding 20
+        corner-radius 14
+    }
+    previews {
+        max-height 400
+        max-scale 0.5
+    }
+}

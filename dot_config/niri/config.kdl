@@ -1,0 +1,24 @@
+include "./cfg/animation.kdl"
+include "./cfg/autostart.kdl"
+include "./cfg/keybinds.kdl"
+include "./cfg/input.kdl"
+include "./cfg/theme.kdl"
+include "./cfg/layout.kdl"
+include "./cfg/rules.kdl"
+include "./cfg/misc.kdl"
+include "./cfg/outputs.kdl"
+include "./cfg/gestures.kdl"
+
+recent-windows {
+    open-delay-ms 50
+    highlight {
+        active-color "#7aa2f7ff" 
+        urgent-color "#f7768eff" 
+        padding 20 
+        corner-radius 14 
+    }
+    previews {
+        max-height 400
+        max-scale 0.5
+    }
+}
