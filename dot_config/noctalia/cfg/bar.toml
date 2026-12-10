@@ -1,0 +1,10 @@
+[bar]
+order = [ "default" ]
+
+[bar.default]
+start = [ "launcher", "clock", "sysmon", "bar", "media"]
+center = [ "workspaces" ]
+end = [ "tray", "notifications", "bluetooth", "widget", "volume", "session" ]
+margin_ends = 0
+radius_top_left = 0
+radius_top_right = 0

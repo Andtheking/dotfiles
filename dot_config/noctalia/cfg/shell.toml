@@ -1,0 +1,31 @@
+[shell]
+polkit_agent = true
+screen_time_enabled = true
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+    pinned = [ "brave-browser", "discord", "Alacritty", "com.microsoft.VSCode" ]
+
+    [shell.panel]
+    open_near_click_launcher = true
+    open_near_click_wallpaper = true
+
+[dock]
+enabled = false
+
+[hot_corners]
+enabled = true
+
+[lockscreen]
+blurred_desktop = false
+transition_duration = 500
+
+[backdrop]
+enabled = true
+
+[idle]
+pre_action_fade_seconds = 0
+
+[location]
+auto_locate = true

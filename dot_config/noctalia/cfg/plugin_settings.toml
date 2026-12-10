@@ -1,0 +1,9 @@
+[plugin_settings."yuuto/arch-updater"]
+aur_helper = "paru"
+auto_check_hours = 2
+
+[plugins]
+enabled = [
+    "yuuto/arch-updater",
+    "nightwatch75/dns-switcher"
+]

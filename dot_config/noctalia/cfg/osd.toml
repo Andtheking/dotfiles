@@ -1,0 +1,6 @@
+[osd]
+position = "top_right"
+
+    [osd.kinds]
+    lock_keys = false
+    media = false
