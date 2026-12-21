@@ -8,6 +8,7 @@ REPO_PKGS=(
   filelight
   xournalpp
   telegram-desktop
+  dolphin
 )
 
 AUR_PKGS=(
