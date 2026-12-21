@@ -1,4 +1,4 @@
-window-rule {
+gwindow-rule {
     geometry-corner-radius 20
     clip-to-geometry true
 }
@@ -14,6 +14,13 @@ window-rule {
     default-floating-position x=10 y=10 relative-to="bottom-right"
     open-focused false
 }
+
+// Drunken Goddess Reflux rule
+window-rule { 
+    match app-id=r"steam_app_4150720" 
+    open-fullscreen true 
+}
+
 
 window-rule {
     match app-id=r"^MateEngineX.x86_64$"

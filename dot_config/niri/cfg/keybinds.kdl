@@ -5,7 +5,7 @@ binds {
    Mod+D hotkey-overlay-title="Open App Launcher: Noctalia"    { spawn-sh "noctalia msg panel-toggle launcher"; }
    Mod+L hotkey-overlay-title="Lock Screen: Noctalia"          { spawn-sh "noctalia msg session lock"; }
    Mod+E hotkey-overlay-title="File Manager: Nautilus"         { spawn "dolphin"; }
-   CTRL+ALT+Delete hotkey-overlay-title="Session: Noctalia" { spawn-sh "noctalia msg panel-toggle session"; }
+   CTRL+ALT+Delete hotkey-overlay-title="Session: Noctalia"    { spawn-sh "noctalia msg panel-toggle session"; }
    
 
    // ─── Media Controls ───
@@ -97,12 +97,12 @@ binds {
    Mod+F             { maximize-column; }
    Mod+W             { toggle-column-tabbed-display; }
    // ─── Screenshot Region ───
-   Print                                                             { spawn-sh "~/scripts/screenshot.sh"; }
-   Mod+Shift+S hotkey-overlay-title="Screen Region: Custom script"   { spawn-sh "~/scripts/screenshot.sh"; }
-   Mod+P                                                             { spawn-sh "~/scripts/screenshot.sh"; }
+   Print                                                        { spawn-sh "noctalia msg screenshot-region --annotate"; }
+   Mod+Shift+S hotkey-overlay-title="Screen Region: Noctalia"   { spawn-sh "noctalia msg screenshot-region --annotate"; }
+   Mod+P                                                        { spawn-sh "noctalia msg screenshot-region --annotate"; }
    // ─── Screenshot Fullscreen ───
-   Shift+Print                                                                { spawn-sh "~/scripts/screenshot.sh full"; }
-   Mod+Shift+Ctrl+S hotkey-overlay-title="Screen Fullscreen: Custom script"   { spawn-sh "~/scripts/screenshot.sh full"; }
+   Shift+Print                                                  { spawn-sh "noctalia msg screenshot-fullscreen"; }
+   Mod+Shift+Ctrl+S hotkey-overlay-title="Screen Fullscreen: Noctalia"   { spawn-sh "noctalia msg screenshot-fullscreen"; }
    // ─── Emergency Escape Key ───
    // Use this when a fullscreen app blocks your keybinds.
    // It disables any active keyboard shortcut inhibitor, restoring control.

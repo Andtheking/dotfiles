@@ -13,6 +13,7 @@ REPO_PKGS=(
 AUR_PKGS=(
   brave-bin
   visual-studio-code-bin
+  ttf-meslo-nerd
 )
 
 sudo pacman -Syu --needed --noconfirm "${REPO_PKGS[@]}"
